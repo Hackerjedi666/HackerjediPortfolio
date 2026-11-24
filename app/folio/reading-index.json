@@ -1,0 +1,520 @@
+[
+  {
+    "name": "OverWatch Labs",
+    "url": "https://www.overwatchlabs.ai/blog",
+    "entries": [
+      {
+        "title": "Choose a pentest or red team",
+        "url": "https://www.overwatchlabs.ai/blog-pentest-vs-redteam"
+      },
+      {
+        "title": "IDOR & access control",
+        "url": "https://www.overwatchlabs.ai/blog-idor"
+      },
+      {
+        "title": "What a Content-Security-Policy actually stops",
+        "url": "https://www.overwatchlabs.ai/blog-csp-that-holds"
+      },
+      {
+        "title": "Business logic flaws",
+        "url": "https://www.overwatchlabs.ai/blog-business-logic"
+      },
+      {
+        "title": "Sessions, tokens & account access",
+        "url": "https://www.overwatchlabs.ai/blog-beyond-passwords"
+      },
+      {
+        "title": "Assumed-breach assessments",
+        "url": "https://www.overwatchlabs.ai/blog-assumed-breach"
+      },
+      {
+        "title": "Active Directory Certificate Services",
+        "url": "https://www.overwatchlabs.ai/blog-adcs"
+      },
+      {
+        "title": "Endpoint detection limitations",
+        "url": "https://www.overwatchlabs.ai/blog-edr-evasion"
+      },
+      {
+        "title": "Antivirus and layered defenses",
+        "url": "https://www.overwatchlabs.ai/blog-antivirus-bypass"
+      },
+      {
+        "title": "Using SAST in code review",
+        "url": "https://www.overwatchlabs.ai/blog-sast-floor"
+      },
+      {
+        "title": "Secrets in CI/CD",
+        "url": "https://www.overwatchlabs.ai/blog-pipeline-secrets"
+      },
+      {
+        "title": "Stop people sending as your domain",
+        "url": "https://www.overwatchlabs.ai/blog-dmarc-rollout"
+      },
+      {
+        "title": "Is this email phishing? A triage walkthrough",
+        "url": "https://www.overwatchlabs.ai/blog-phishing-triage"
+      },
+      {
+        "title": "Cryptocurrency privacy: the ledger never forgets",
+        "url": "https://www.overwatchlabs.ai/blog-crypto-privacy"
+      },
+      {
+        "title": "What a VPN does and does not hide",
+        "url": "https://www.overwatchlabs.ai/blog-vpn-anonymity"
+      },
+      {
+        "title": "Deletion, backups & data traces",
+        "url": "https://www.overwatchlabs.ai/blog-deleted-evidence"
+      },
+      {
+        "title": "Public exposure and dark-web claims",
+        "url": "https://www.overwatchlabs.ai/blog-dark-web-tracking"
+      },
+      {
+        "title": "What your domain gives away",
+        "url": "https://www.overwatchlabs.ai/blog-outside-view"
+      },
+      {
+        "title": "Start an investigation from an IP",
+        "url": "https://www.overwatchlabs.ai/blog-pivot-from-ip"
+      },
+      {
+        "title": "Investigate suspicious infrastructure",
+        "url": "https://www.overwatchlabs.ai/blog-investigate-infrastructure"
+      },
+      {
+        "title": "Validate threat intelligence",
+        "url": "https://www.overwatchlabs.ai/blog-validate-intelligence"
+      },
+      {
+        "title": "Connect indicators",
+        "url": "https://www.overwatchlabs.ai/blog-connect-indicators"
+      },
+      {
+        "title": "Prioritize security alerts",
+        "url": "https://www.overwatchlabs.ai/blog-prioritize-alerts"
+      },
+      {
+        "title": "Reduce false positives",
+        "url": "https://www.overwatchlabs.ai/blog-reduce-false-positives"
+      },
+      {
+        "title": "What is a blockchain, and what is Web3?",
+        "url": "https://www.overwatchlabs.ai/blog-what-is-blockchain"
+      },
+      {
+        "title": "What is an address on Ethereum?",
+        "url": "https://www.overwatchlabs.ai/blog-what-is-an-address"
+      },
+      {
+        "title": "What is a crypto wallet, really?",
+        "url": "https://www.overwatchlabs.ai/blog-crypto-wallets"
+      },
+      {
+        "title": "What is a smart contract?",
+        "url": "https://www.overwatchlabs.ai/blog-smart-contracts"
+      },
+      {
+        "title": "What languages are smart contracts written in?",
+        "url": "https://www.overwatchlabs.ai/blog-web3-languages"
+      },
+      {
+        "title": "What is a swap?",
+        "url": "https://www.overwatchlabs.ai/blog-what-is-a-swap"
+      },
+      {
+        "title": "What is an automated market maker?",
+        "url": "https://www.overwatchlabs.ai/blog-what-are-amms"
+      },
+      {
+        "title": "What is a bridge, and why are bridges risky?",
+        "url": "https://www.overwatchlabs.ai/blog-what-is-a-bridge"
+      },
+      {
+        "title": "How reentrancy drains a contract",
+        "url": "https://www.overwatchlabs.ai/blog-reentrancy"
+      },
+      {
+        "title": "Access control in smart contracts",
+        "url": "https://www.overwatchlabs.ai/blog-access-control"
+      },
+      {
+        "title": "Integer overflow, underflow and unchecked math",
+        "url": "https://www.overwatchlabs.ai/blog-integer-overflow"
+      },
+      {
+        "title": "Price manipulation and the flash-loan problem",
+        "url": "https://www.overwatchlabs.ai/blog-price-oracle"
+      },
+      {
+        "title": "How an Ethereum transaction really works",
+        "url": "https://www.overwatchlabs.ai/blog-gas-and-transactions"
+      },
+      {
+        "title": "Signature replay: when a valid signature is used twice",
+        "url": "https://www.overwatchlabs.ai/blog-signature-replay"
+      },
+      {
+        "title": "Blind signing: the transaction you did not read",
+        "url": "https://www.overwatchlabs.ai/blog-signature-phishing"
+      },
+      {
+        "title": "Front-running and MEV: the mempool is a glass house",
+        "url": "https://www.overwatchlabs.ai/blog-front-running"
+      },
+      {
+        "title": "The first-depositor share inflation attack",
+        "url": "https://www.overwatchlabs.ai/blog-vault-inflation"
+      },
+      {
+        "title": "delegatecall and the proxy that overwrote itself",
+        "url": "https://www.overwatchlabs.ai/blog-delegatecall-proxy"
+      },
+      {
+        "title": "Inside the macOS Keychain: from your password to the assembly",
+        "url": "https://www.overwatchlabs.ai/blog-macos-keychain"
+      }
+    ]
+  },
+  {
+    "name": "Forensia journal",
+    "url": "https://web3.forensia.ai/blog",
+    "entries": [
+      {
+        "title": "A simpler investigation interface, built around one search",
+        "url": "https://web3.forensia.ai/blog/simpler-investigation-interface"
+      },
+      {
+        "title": "Reading a transaction as a tree of contract calls",
+        "url": "https://web3.forensia.ai/blog/transaction-execution-tree"
+      },
+      {
+        "title": "Who actually executed each step of a transaction",
+        "url": "https://web3.forensia.ai/blog/who-executed-each-call"
+      },
+      {
+        "title": "Telling failed actions apart from completed movements",
+        "url": "https://web3.forensia.ai/blog/failed-actions-versus-completed-movements"
+      },
+      {
+        "title": "Reading a direct ETH to WETH wrap or unwrap",
+        "url": "https://web3.forensia.ai/blog/eth-and-weth-wrapping-explained"
+      },
+      {
+        "title": "Connecting a token approval to the transfer that followed",
+        "url": "https://web3.forensia.ai/blog/approvals-and-later-transfers"
+      },
+      {
+        "title": "What code was at an address when the transaction ran",
+        "url": "https://web3.forensia.ai/blog/contract-code-at-a-past-block"
+      },
+      {
+        "title": "Before and after: what one transaction changed",
+        "url": "https://web3.forensia.ai/blog/before-and-after-a-transaction"
+      },
+      {
+        "title": "Comparing contract code before, after and at block end",
+        "url": "https://web3.forensia.ai/blog/comparing-code-across-observation-points"
+      },
+      {
+        "title": "A timeline that groups by transaction and keeps its gaps",
+        "url": "https://web3.forensia.ai/blog/transaction-grouped-activity-timeline"
+      },
+      {
+        "title": "One timeline across two saved captures",
+        "url": "https://web3.forensia.ai/blog/timeline-across-two-saved-captures"
+      },
+      {
+        "title": "When two captures disagree, Forensia keeps both versions",
+        "url": "https://web3.forensia.ai/blog/disagreement-between-saved-captures"
+      },
+      {
+        "title": "Notes that point at the exact records they rely on",
+        "url": "https://web3.forensia.ai/blog/evidence-linked-notes-across-captures"
+      },
+      {
+        "title": "Checking what the screen says against the responses that were kept",
+        "url": "https://web3.forensia.ai/blog/checking-interpretations-against-retained-evidence"
+      },
+      {
+        "title": "Making the transaction, its receipt and its block agree first",
+        "url": "https://web3.forensia.ai/blog/transaction-receipt-block-consistency"
+      },
+      {
+        "title": "One Bitcoin transaction, three allocation assumptions, side by side",
+        "url": "https://web3.forensia.ai/blog/bitcoin-allocation-assumptions-compared"
+      },
+      {
+        "title": "Following spent Bitcoin outputs, one checked step at a time",
+        "url": "https://web3.forensia.ai/blog/following-spent-bitcoin-outputs"
+      },
+      {
+        "title": "Following transfers Forensia has already captured",
+        "url": "https://web3.forensia.ai/blog/evm-trails-from-captured-transfers"
+      },
+      {
+        "title": "Checking what an ETH recipient sent next, within fixed bounds",
+        "url": "https://web3.forensia.ai/blog/native-asset-recipient-checks"
+      },
+      {
+        "title": "Checking what a token recipient did next with the same token",
+        "url": "https://web3.forensia.ai/blog/erc20-token-recipient-checks"
+      },
+      {
+        "title": "Checking one Across bridge journey between Ethereum and Base",
+        "url": "https://web3.forensia.ai/blog/across-bridge-journey-check"
+      },
+      {
+        "title": "Saving trace progress and bridge checks apart from the original result",
+        "url": "https://web3.forensia.ai/blog/saved-trace-and-bridge-checkpoints"
+      },
+      {
+        "title": "What happens to a saved trace when a check is interrupted",
+        "url": "https://web3.forensia.ai/blog/recovery-after-interrupted-tracing"
+      },
+      {
+        "title": "An experiment: locating one older wallet transaction by its nonce",
+        "url": "https://web3.forensia.ai/blog/nonce-transition-history-fallback"
+      },
+      {
+        "title": "What Forensia is for",
+        "url": "https://web3.forensia.ai/blog/what-forensia-is-for"
+      }
+    ]
+  },
+  {
+    "name": "Forensia guides",
+    "url": "https://web3.forensia.ai/docs",
+    "entries": [
+      {
+        "title": "How to read a transaction",
+        "url": "https://web3.forensia.ai/docs/reading-a-transaction"
+      },
+      {
+        "title": "Following funds, one hop at a time",
+        "url": "https://web3.forensia.ai/docs/following-funds"
+      },
+      {
+        "title": "Captured, bounded, declined",
+        "url": "https://web3.forensia.ai/docs/evidence-grades"
+      },
+      {
+        "title": "Addresses, wallets and contracts",
+        "url": "https://web3.forensia.ai/docs/addresses-wallets-contracts"
+      },
+      {
+        "title": "Two ledgers: UTXO and account",
+        "url": "https://web3.forensia.ai/docs/utxo-and-account-models"
+      },
+      {
+        "title": "Tokens, events and approvals",
+        "url": "https://web3.forensia.ai/docs/tokens-and-events"
+      },
+      {
+        "title": "Bridges, mixers and exchanges",
+        "url": "https://web3.forensia.ai/docs/bridges-mixers-exchanges"
+      },
+      {
+        "title": "What on-chain data cannot tell you",
+        "url": "https://web3.forensia.ai/docs/what-the-chain-cannot-tell-you"
+      },
+      {
+        "title": "Reading a Free result",
+        "url": "https://web3.forensia.ai/docs/free-result-guide"
+      },
+      {
+        "title": "Recognising what you pasted",
+        "url": "https://web3.forensia.ai/docs/identifier-detection"
+      },
+      {
+        "title": "Finding the right network",
+        "url": "https://web3.forensia.ai/docs/network-resolution"
+      },
+      {
+        "title": "Sources, fallback and cool-downs",
+        "url": "https://web3.forensia.ai/docs/source-selection"
+      },
+      {
+        "title": "Budgets and bounded lookups",
+        "url": "https://web3.forensia.ai/docs/lookup-budgets"
+      },
+      {
+        "title": "How activity is collected",
+        "url": "https://web3.forensia.ai/docs/activity-collection"
+      },
+      {
+        "title": "Evidence records and fingerprints",
+        "url": "https://web3.forensia.ai/docs/evidence-capture"
+      },
+      {
+        "title": "The local evidence vault",
+        "url": "https://web3.forensia.ai/docs/evidence-vault"
+      },
+      {
+        "title": "Re-checking a result against saved responses",
+        "url": "https://web3.forensia.ai/docs/replay-verification"
+      },
+      {
+        "title": "Wallet or contract",
+        "url": "https://web3.forensia.ai/docs/account-classification"
+      },
+      {
+        "title": "Verified source metadata",
+        "url": "https://web3.forensia.ai/docs/contract-verification"
+      },
+      {
+        "title": "Proxies and implementations",
+        "url": "https://web3.forensia.ai/docs/proxy-resolution"
+      },
+      {
+        "title": "Counting functions in bytecode",
+        "url": "https://web3.forensia.ai/docs/selector-surface"
+      },
+      {
+        "title": "Who created a contract",
+        "url": "https://web3.forensia.ai/docs/deployment-provenance"
+      },
+      {
+        "title": "Ownership, upgrade and role events",
+        "url": "https://web3.forensia.ai/docs/administrative-events"
+      },
+      {
+        "title": "Code at the time of a transaction",
+        "url": "https://web3.forensia.ai/docs/historical-code"
+      },
+      {
+        "title": "Did the transaction succeed",
+        "url": "https://web3.forensia.ai/docs/execution-status"
+      },
+      {
+        "title": "Reading token transfers",
+        "url": "https://web3.forensia.ai/docs/token-event-decoding"
+      },
+      {
+        "title": "What ran inside a transaction",
+        "url": "https://web3.forensia.ai/docs/call-trace"
+      },
+      {
+        "title": "Why a call failed",
+        "url": "https://web3.forensia.ai/docs/call-failure-origin"
+      },
+      {
+        "title": "What a transaction changed",
+        "url": "https://web3.forensia.ai/docs/state-changes"
+      },
+      {
+        "title": "Approvals and permissions",
+        "url": "https://web3.forensia.ai/docs/approvals"
+      },
+      {
+        "title": "Recognising a wrap or unwrap",
+        "url": "https://web3.forensia.ai/docs/protocol-actions"
+      },
+      {
+        "title": "Following ETH onward",
+        "url": "https://web3.forensia.ai/docs/native-onward-tracing"
+      },
+      {
+        "title": "Following a token onward",
+        "url": "https://web3.forensia.ai/docs/token-onward-tracing"
+      },
+      {
+        "title": "Linking records you already have",
+        "url": "https://web3.forensia.ai/docs/captured-transfer-trail"
+      },
+      {
+        "title": "What counts as later",
+        "url": "https://web3.forensia.ai/docs/ordering-rules"
+      },
+      {
+        "title": "Fan-out and rapid forwarding",
+        "url": "https://web3.forensia.ai/docs/distribution-patterns"
+      },
+      {
+        "title": "Spotting a bridge crossing",
+        "url": "https://web3.forensia.ai/docs/bridge-identifiers"
+      },
+      {
+        "title": "Matching an Across bridge transfer",
+        "url": "https://web3.forensia.ai/docs/across-journey"
+      },
+      {
+        "title": "Saved traces and recovery",
+        "url": "https://web3.forensia.ai/docs/resumable-traces"
+      },
+      {
+        "title": "Reading a Bitcoin address or transaction",
+        "url": "https://web3.forensia.ai/docs/bitcoin-lookup"
+      },
+      {
+        "title": "Which output is the change",
+        "url": "https://web3.forensia.ai/docs/change-output-heuristics"
+      },
+      {
+        "title": "Structural traits of a transaction",
+        "url": "https://web3.forensia.ai/docs/wallet-fingerprint"
+      },
+      {
+        "title": "CoinJoin and equal-output shapes",
+        "url": "https://web3.forensia.ai/docs/coinjoin-shapes"
+      },
+      {
+        "title": "Peel chains",
+        "url": "https://web3.forensia.ai/docs/peel-chains"
+      },
+      {
+        "title": "Following Bitcoin spends",
+        "url": "https://web3.forensia.ai/docs/bitcoin-spend-tracing"
+      },
+      {
+        "title": "Which input paid which output",
+        "url": "https://web3.forensia.ai/docs/value-allocation"
+      },
+      {
+        "title": "Why addresses are not grouped",
+        "url": "https://web3.forensia.ai/docs/clustering-limits"
+      },
+      {
+        "title": "How a finding is built",
+        "url": "https://web3.forensia.ai/docs/finding-model"
+      },
+      {
+        "title": "Sanctions list screening",
+        "url": "https://web3.forensia.ai/docs/sanctions-screening"
+      },
+      {
+        "title": "Reported phishing addresses",
+        "url": "https://web3.forensia.ai/docs/phishing-screening"
+      },
+      {
+        "title": "The public contract registry",
+        "url": "https://web3.forensia.ai/docs/contract-registry"
+      },
+      {
+        "title": "Look-alike addresses",
+        "url": "https://web3.forensia.ai/docs/lookalike-addresses"
+      },
+      {
+        "title": "Token names you cannot trust",
+        "url": "https://web3.forensia.ai/docs/token-labels"
+      },
+      {
+        "title": "Privacy pool contracts",
+        "url": "https://web3.forensia.ai/docs/privacy-pool-patterns"
+      },
+      {
+        "title": "The connection graph",
+        "url": "https://web3.forensia.ai/docs/connection-graph"
+      },
+      {
+        "title": "Comparing captures and building timelines",
+        "url": "https://web3.forensia.ai/docs/comparing-captures"
+      },
+      {
+        "title": "Saving a result and exporting a report",
+        "url": "https://web3.forensia.ai/docs/saved-investigations-and-reports"
+      }
+    ]
+  }
+]

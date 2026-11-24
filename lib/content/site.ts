@@ -387,6 +387,7 @@ export const TOOLKIT: string[] = DISCIPLINES.flatMap((d) => d.tools);
 export type CareerPoint = { when: string; what: string; role: string };
 
 export const CAREER: CareerPoint[] = [
+  { when: "Present", what: "OverWatch Labs", role: "Founder" },
   { when: "2024 to present", what: "BDO India", role: "Red Team Specialist" },
   {
     when: "2022 to 2024",

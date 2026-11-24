@@ -383,6 +383,7 @@ export const PORTFOLIO_DATA = {
       name: "Certified Network Defender",
       issuer: "EC-Council",
     },
+    { id: "iso27001", name: "ISO 27001" },
   ] as Certification[],
 
   projects: [

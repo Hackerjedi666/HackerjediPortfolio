@@ -1,0 +1,200 @@
+WEBVTT
+
+00:00.000 --> 00:02.167
+You download
+a container image.
+
+00:02.167 --> 00:04.700
+An AI tool.
+All the usual checks.
+
+00:04.700 --> 00:05.967
+You verify
+its signature.
+
+00:05.967 --> 00:08.567
+And deploy it
+with confidence.
+
+00:08.567 --> 00:11.733
+But that image contained
+malware.
+
+00:11.733 --> 00:14.667
+LiteLLM.
+Black October.
+
+00:14.667 --> 00:15.900
+So, basically…
+
+00:15.900 --> 00:17.933
+LiteLLM connects applications
+
+00:17.933 --> 00:19.933
+to different
+AI providers.
+
+00:19.933 --> 00:21.233
+On
+October 21,
+
+00:21.233 --> 00:25.300
+The same day as
+PHP’s emergency fixes.
+
+00:25.300 --> 00:28.133
+LiteLLM
+1.107.0
+
+00:28.133 --> 00:29.333
+the release was
+poisoned.
+
+00:29.333 --> 00:31.633
+Here’s how
+it happened.
+
+00:31.633 --> 00:33.633
+Months earlier,
+an admin key
+
+00:33.633 --> 00:36.133
+was committed to
+GitHub history.
+
+00:36.133 --> 00:38.733
+And nobody
+revoked it.
+
+00:38.733 --> 00:40.833
+Attackers used that key
+
+00:40.833 --> 00:42.433
+to access
+an internal service
+
+00:42.433 --> 00:44.367
+and extract
+a GitHub token
+
+00:44.367 --> 00:47.233
+with
+owner permissions.
+
+00:47.233 --> 00:48.733
+After that,
+
+00:48.733 --> 00:50.600
+they stole
+maintainer credentials
+
+00:50.600 --> 00:53.167
+and changed
+the release workflow.
+
+00:53.167 --> 00:55.267
+The process that
+
+00:55.267 --> 00:56.700
+publishes the software.
+
+00:56.700 --> 00:59.333
+They pointed
+the automated workflow
+
+00:59.333 --> 01:03.067
+to their own
+malicious copy.
+
+01:03.067 --> 01:05.200
+And the
+official pipeline
+
+01:05.200 --> 01:07.033
+released that malware
+
+01:07.033 --> 01:08.367
+to the
+whole world.
+
+01:08.367 --> 01:10.167
+A classic
+supply-chain attack.
+
+01:10.167 --> 01:12.867
+The malware had
+another trick.
+
+01:12.867 --> 01:14.567
+It hooked itself into
+
+01:14.567 --> 01:15.800
+Python’s startup.
+
+01:15.800 --> 01:17.633
+Simply
+starting Python
+
+01:17.633 --> 01:20.233
+in that environment
+could launch it.
+
+01:20.233 --> 01:21.967
+You didn’t even need to
+
+01:21.967 --> 01:24.067
+import LiteLLM.
+
+01:24.067 --> 01:25.867
+It searched for
+AI API keys,
+
+01:25.867 --> 01:27.900
+cloud access,
+
+01:27.900 --> 01:28.767
+GitHub tokens.
+
+01:28.767 --> 01:30.367
+It also included
+a backdoor
+
+01:30.367 --> 01:32.600
+capable of fetching
+and running more code.
+
+01:32.600 --> 01:34.467
+The malicious release
+was removed.
+
+01:34.467 --> 01:37.033
+But users still had to
+rebuild environments
+
+01:37.033 --> 01:38.433
+and
+change their keys.
+
+01:38.433 --> 01:40.033
+All of this started with
+
+01:40.033 --> 01:41.333
+one leaked credential.
+
+01:41.333 --> 01:42.033
+Amazing, right?
+
+01:42.033 --> 01:45.600
+Even the
+signature
+
+01:45.600 --> 01:47.067
+on the container image
+didn’t help.
+
+01:47.067 --> 01:48.800
+Attackers controlled
+the signing process
+
+01:48.800 --> 01:49.967
+itself.

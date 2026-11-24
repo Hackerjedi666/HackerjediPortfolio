@@ -1,0 +1,125 @@
+WEBVTT
+
+00:00.067 --> 00:00.633
+Black October
+
+00:00.633 --> 00:01.633
+was one of the most
+
+00:01.633 --> 00:02.433
+craziest months
+
+00:02.433 --> 00:03.267
+in cybersecurity
+
+00:03.267 --> 00:04.433
+and I'm going to
+cover why.
+
+00:04.800 --> 00:05.267
+Because…
+
+00:05.400 --> 00:06.367
+first of all,
+
+00:06.400 --> 00:07.300
+PHP got hacked.
+
+00:07.633 --> 00:08.800
+and an attacker
+could control
+
+00:08.967 --> 00:09.833
+everything
+
+00:10.000 --> 00:10.733
+that ran on PHP
+
+00:10.733 --> 00:12.000
+without logging in.
+
+00:12.200 --> 00:13.833
+An official
+LiteLLM release,
+
+00:14.000 --> 00:15.067
+which is an AI gateway
+
+00:15.067 --> 00:15.833
+or Python library,
+
+00:15.900 --> 00:17.100
+whatever you want
+to call it,
+
+00:17.300 --> 00:18.200
+released a version
+
+00:18.200 --> 00:19.833
+which is a credential-
+stealing malware.
+
+00:20.033 --> 00:21.667
+And a firmware
+got hacked
+
+00:21.667 --> 00:22.433
+in a way that
+
+00:22.433 --> 00:23.333
+anybody could
+
+00:23.533 --> 00:24.467
+execute code
+
+00:24.700 --> 00:25.733
+during the network boot
+
+00:25.733 --> 00:27.233
+before the operating
+system loaded.
+
+00:27.367 --> 00:28.800
+And hackers even
+
+00:28.800 --> 00:29.633
+attacked the
+
+00:29.633 --> 00:31.233
+refrigeration system
+in France,
+
+00:31.500 --> 00:32.567
+which is very weird.
+
+00:32.733 --> 00:33.067
+So yeah,
+
+00:33.067 --> 00:34.133
+even fridges got hacked.
+
+00:34.300 --> 00:35.567
+I am going to
+cover everything:
+
+00:35.567 --> 00:36.333
+who got hacked,
+
+00:36.433 --> 00:37.000
+what happened,
+
+00:37.167 --> 00:38.333
+and who got targeted.
+
+00:38.533 --> 00:39.367
+And first up
+
+00:39.367 --> 00:40.733
+is PHP2Shell.
+
+00:40.733 --> 00:42.467
+because that is one
+of the most craziest
+
+00:42.467 --> 00:43.733
+exploits you'll ever see.

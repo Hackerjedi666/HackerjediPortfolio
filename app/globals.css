@@ -56,12 +56,17 @@
      --color-panel, which is the lightest dark surface text sits on
      (checked, not assumed — the old comments in this file show how
      easily "visually fine" lands under 4.5:1 on a dark ground). */
-  --color-ink: #ffffff;          /* headlines, primary text */
-  --color-ink-soft: #d6d6dc;     /* emphasised body — 14.9:1 */
-  --color-ink-body: #a8a8b2;     /* body copy — 8.1:1 */
-  --color-ink-label: #8b8b96;    /* eyebrows, meta — 5.7:1 */
-  --color-ink-dim: #7c7c86;      /* tertiary detail — 4.6:1 */
-  --color-ink-ghost: #6a6a75;    /* large display clause only — 3.6:1 on panel */
+  /* KALA DIRECTION. Three of these six are read straight from the
+     reference stylesheet (--tx #dfdfdf, --tx2 #767676, --tx3 #292929).
+     The reference has only those three; -soft and -body are steps
+     interpolated between the first two, because this site carries long
+     paragraphs the reference does not and #767676 is only 4.6:1. */
+  --color-ink: #dfdfdf;          /* primary text — 15.7:1 on black (ref --tx) */
+  --color-ink-soft: #c2c2c2;     /* emphasised body — 11.9:1 (interpolated) */
+  --color-ink-body: #9c9c9c;     /* body copy — 7.7:1 (interpolated) */
+  --color-ink-label: #767676;    /* labels, meta — 4.6:1 (ref --tx2) */
+  --color-ink-dim: #767676;      /* tertiary detail — 4.6:1 (ref --tx2) */
+  --color-ink-ghost: #292929;    /* decorative only, never text (ref --tx3) */
 
   /* Ink on bone panels. */
   --color-ink-lt: #0a0a0b;
@@ -71,16 +76,40 @@
      Root mode (konami) re-points --color-acid; every accent surface
      re-themes for free because nothing hardcodes it. The name stays
      "acid" so no component changes. */
-  --color-acid: #c7f23a;         /* acid lime — 15.6:1 on panel */
-  --color-acid-lift: #d9ff62;    /* hover only */
-  --color-acid-ink: #08080a;     /* text ON an accent fill — 15.9:1 */
+  --color-acid: #eb0004;         /* signal red — 4.5:1 on black (ref --cf) */
+  --color-acid-lift: #ff3a3d;    /* hover only — 6.3:1 */
+  --color-acid-ink: #ffffff;     /* text ON an accent fill — 4.6:1 */
+
+  /* NEW for the Kala direction. The system had nothing for these. */
+  --color-grid: rgba(235, 0, 4, 0.2);    /* registration lines (ref --grid-lines) */
+  --color-rule: #767676;                 /* ticked hairline (ref --border) */
+  --color-blob: #ffffff;                 /* liquid cursor; inverts via difference */
   /* The marker wash that goes with this accent is declared in :root just
      below, not here — see the note there. */
 
   /* ---------- Type: display + body + data ---------- */
-  --font-display: var(--font-space-grotesk), "Space Grotesk", ui-sans-serif, sans-serif;
-  --font-body: var(--font-manrope), Manrope, ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, "SFMono-Regular", monospace;
+  /* ONE FAMILY. The reference sets the entire site in Cascadia Code, and
+     that single decision is most of its character. All three roles point
+     at it, so every component that already speaks in --font-display /
+     -body / -mono re-skins without being touched. */
+  --font-display: var(--font-cascadia), "Cascadia Code", ui-monospace, monospace;
+  --font-body: var(--font-cascadia), "Cascadia Code", ui-monospace, monospace;
+  --font-mono: var(--font-cascadia), "Cascadia Code", ui-monospace, monospace;
+
+  /* NEW type steps, read from the reference (px converted to rem). */
+  --text-mega: clamp(2rem, 12vw, 11.25rem);        /* 32→180, the one giant */
+  --text-mega--line-height: 0.9;
+  --text-head: clamp(1.5rem, 8vw, 4rem);           /* 24→64, section heads */
+  --text-head--line-height: 1;
+  --text-say: clamp(1.125rem, 2.25vw, 2rem);       /* 18→32, statement lines */
+  --text-say--line-height: 1.2;
+  /* The hero wordmark. Sized so its two lines stand about as tall as the
+     reference's logotype (135px at 1440), which is what puts the first
+     rule at the right height and keeps the whole hero inside one screen.
+     At the mega size it was 278px tall and pushed the link row off the
+     bottom. */
+  --text-wordmark: clamp(3rem, 6.2vw, 5.6rem);     /* 48→90 */
+  --text-wordmark--line-height: 0.8;
 
   /* ---------- Scale — ten steps, and they are far apart ----------
      The rebuilt design collapsed 21 sizes to 10. Six of the old ones
@@ -144,10 +173,17 @@
   --spacing-bento: 0.4375rem;    /* 7 — gutter between panels */
   --spacing-section: 7rem;       /* 112 — section vertical padding */
 
-  /* ---------- Radii — three ---------- */
-  --radius-pill: 6.25rem;        /* 100 */
-  --radius-cell: 1rem;           /* 16 */
-  --radius-panel: 1.75rem;       /* 28 */
+  /* NEW. The reference's one horizontal measure (ref --side-padding). */
+  --spacing-side: clamp(0.75rem, 4vw, 2.625rem);   /* 12→42 */
+
+  /* ---------- Radii — all zero ----------
+     The reference stylesheet contains no border-radius, no box-shadow and
+     no backdrop-filter at all. Hard edges are the look, so the three
+     radius tokens collapse rather than being removed: every component
+     that uses them squares off for free. */
+  --radius-pill: 0;
+  --radius-cell: 0;
+  --radius-panel: 0;
 
   /* ---------- Motion — ONE curve, two durations ----------
      Entrances 700ms, hovers 400ms, and nothing is ever linear or
@@ -164,6 +200,18 @@
   --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
   --duration-enter: 700ms;
   --duration-hover: 400ms;
+
+  /* NEW motion values, each read from the reference's CSS or GSAP calls.
+     --ease-out-expo above is ALREADY the reference's entrance curve
+     (0.16, 1, 0.3, 1), so that one is reused rather than re-declared. */
+  --ease-power3: cubic-bezier(0.215, 0.61, 0.355, 1);  /* GSAP power3.out */
+  --ease-back: cubic-bezier(0.34, 1.56, 0.64, 1);      /* card cursor overshoot */
+  --duration-word: 600ms;     /* word reveal: filter + opacity */
+  --duration-mask: 1000ms;    /* heading mask reveal */
+  --duration-drop: 600ms;     /* letter drop, 50ms stagger */
+  --duration-cursor: 350ms;   /* card cursor scale */
+  --duration-loop: 28s;       /* marquee, linear */
+  --duration-drift: 30s;      /* registration lines, ease */
 }
 
 /* Declared OUTSIDE @theme on purpose.
@@ -172,7 +220,7 @@
    one, because it is read at runtime by getComputedStyle in the highlighter
    rather than written as a class. A plain :root declaration always ships. */
 :root {
-  --color-marker: rgba(199, 242, 58, 0.3);
+  --color-marker: rgba(235, 0, 4, 0.32);
 }
 
 /* ============================================================
@@ -186,8 +234,13 @@
     background: var(--color-void);
     color: var(--color-ink);
     scroll-behavior: smooth;
-    /* Fixed nav is 57px tall; anchored sections land clear of it. */
-    scroll-padding-top: 5rem;
+    /* ZERO, deliberately. This was 5rem for the previous design's solid
+       nav bar. The new header is transparent and every section opens with
+       several rem of its own padding, so nothing needs clearing; and the
+       scroll controller honours this value, which made every jump land
+       80px short. "Next section" then saw the section it had just reached
+       as still being ahead, and stopped advancing. */
+    scroll-padding-top: 0;
     -webkit-text-size-adjust: 100%;
   }
   body {
@@ -2332,3 +2385,25 @@ html.lenis { scroll-behavior: auto; }
 }
 /* Swap atomically: crossfading two character silhouettes causes ghosting. */
 .hoodie-dev-breathe:has(.hoodie-3d[data-ready="true"]) .hoodie-poster { visibility: hidden; }
+
+/* Inline reading references share one floating card across portfolio editions. */
+a.security-term {
+  color: inherit;
+  font: inherit;
+  text-decoration: underline dotted color-mix(in srgb,currentColor 46%, transparent);
+  text-underline-offset: .2em;
+  text-decoration-thickness: 1px;
+}
+a.security-term:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.security-preview {
+  position: fixed; left: 0; top: 0; z-index: 1100; width: min(300px,calc(100vw - 24px));
+  display: grid; padding: 16px 20px 8px; gap: 6px;
+  background: #23241f; color: #f7f3e6; border: 1px solid #5f5d50; border-radius: 16px;
+  box-shadow: 0 12px 40px #0005; font: 15px/1.35 system-ui,sans-serif;
+}
+.security-preview > span { color: #d4c39c; font: 11px/1.4 ui-monospace,monospace; }
+.security-preview a { min-height: 44px; width: fit-content; display: inline-flex; align-items: center; color: #e8dfc7; text-decoration: underline; text-underline-offset: .2em; }
+.resource-still { height: 60px; margin: -8px -12px 4px; border-radius: 10px; background-position: center; background-size: cover; }
+.resource-still-lab { background-image: url("/folio/overwatch-film-poster.jpg"); }
+.resource-still-forensia { background-image: url("/folio/forensia-connections.jpg"); }
+.security-preview { max-height: calc(100dvh - 24px); overflow-y: auto; }

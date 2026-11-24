@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00.083 --> 00:02.250
+what are the hardest failure modes you
+
+00:02.167 --> 00:04.250
+have observed in AI guided deep learning?
+
+00:04.708 --> 00:06.500
+Letting the AI have too much control,
+
+00:06.750 --> 00:08.083
+because there
+
+00:08.500 --> 00:11.584
+is an extremely wide array of teaching
+
+00:11.500 --> 00:13.042
+philosophies out there.
+
+00:13.750 --> 00:15.459
+Okay, let's say you want even, let's
+
+00:15.375 --> 00:17.709
+use martial arts as an example. There's
+
+00:17.625 --> 00:20.292
+a lot of different schools of thought
+
+00:20.209 --> 00:22.709
+for how to do self defense, or
+
+00:22.625 --> 00:23.959
+at least a lot of different traditions
+
+00:23.875 --> 00:25.375
+that were passed out from different cultures.
+
+00:26.417 --> 00:27.834
+So unless you
+
+00:28.583 --> 00:31.667
+say, hey, which version of that do
+
+00:31.584 --> 00:32.542
+I want and how do I want
+
+00:32.459 --> 00:33.625
+you to execute it?
+
+00:33.666 --> 00:34.958
+Then you're gonna end up with something
+
+00:34.875 --> 00:37.458
+very incoherent, oh, one moment we're doing
+
+00:37.375 --> 00:39.208
+Muay Thai; the next moment we're doing
+
+00:39.125 --> 00:39.666
+Kung Fu
+
+00:41.333 --> 00:43.541
+and so forth and so on. So
+
+00:43.458 --> 00:45.958
+you can't just let an AI loose
+
+00:45.875 --> 00:47.750
+on somebody and say, hey, learn this
+
+00:47.666 --> 00:50.708
+or teach them this. It actually requires
+
+00:50.625 --> 00:53.291
+a surprising amount of hand-holding. There's other
+
+00:53.208 --> 00:54.541
+failure modes, but I would say that's
+
+00:54.458 --> 00:55.875
+probably the biggest one.
