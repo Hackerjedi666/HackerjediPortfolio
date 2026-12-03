@@ -8,7 +8,7 @@ export function Masthead() {
       <div className="mast-copy">
         <p className="f-kicker"><CircledTerm text="Offensive security researcher" /></p>
         <h1 id="folio-title">Abhimanyu<br /><em>Gupta.</em></h1>
-        <p className="mast-intro"><SecurityText text="I founded OverWatch Labs and I’m building Web3 Forensia. I also take a microphone to the people behind the research." /></p>
+        <p className="mast-intro"><SecurityText text="I founded OverWatch Labs and I’m building Web3 Forensia. I find security flaws before attackers do." /></p>
         <div className="mast-actions">
           <a className="f-cta" href="#practice">Explore my practice <span aria-hidden="true">↓</span></a>
           <a className="f-inline" href="#conversations">Watch the films <span aria-hidden="true">↗</span></a>
