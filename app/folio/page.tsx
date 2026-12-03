@@ -97,7 +97,7 @@ export default function Portfolio() {
           <MorphText words={["research.", "interviews.", "assessments."]} /></h2>
         <div className="footer-channel"><p className="f-tag">Direct contact</p><a className="footer-email" href={"mailto:"+EMAIL}>{EMAIL} <Arrow /></a></div>
       </div>
-      <div className="footer-signature"><span>{META.name} <i>·</i> India</span><Socials /><a className="top-link" href="#top">Back to top ↑</a></div>
+      <div className="footer-signature"><span>{META.name}</span><Socials /><a className="top-link" href="#top">Back to top ↑</a></div>
     </footer>
   </div></div>;
 }
